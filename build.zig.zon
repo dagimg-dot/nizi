@@ -1,0 +1,8 @@
+.{
+    .name = .nizi,
+    .fingerprint = 0x5c05e7034e75a5de,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{},
+    .paths = .{ "build.zig", "build.zig.zon", "src", "LICENSE" },
+}
